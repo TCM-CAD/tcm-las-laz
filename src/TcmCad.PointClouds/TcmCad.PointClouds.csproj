@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>TcmCad.PointClouds</PackageId>
+    <Description>Reader of LAS and LAZ point clouds in plain C#. All point formats 0-10. No dependencies.</Description>
+    <PackageTags>las;laz;lidar;pointcloud</PackageTags>
+  </PropertyGroup>
+</Project>
